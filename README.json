@@ -15,8 +15,8 @@
             "id": 95533189,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-26T12:54:59Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T21:24:51Z",
+            "open_issues": 1,
             "owner": "uzh-rpg",
             "repo": "event-based_vision_resources",
             "stars": 3682,
@@ -36,7 +36,7 @@
             "id": 532718427,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T03:41:01Z",
+            "last_commit": "2026-11-29T02:45:55Z",
             "open_issues": 0,
             "owner": "SpikingChen",
             "repo": "SNN-Daily-Arxiv",
@@ -243,7 +243,7 @@
             "open_issues": 75,
             "owner": "jeshraghian",
             "repo": "snntorch",
-            "stars": 2109,
+            "stars": 2111,
             "topics": [
               "machine-learning",
               "neural-networks",
@@ -428,7 +428,7 @@
             "open_issues": 81,
             "owner": "norse",
             "repo": "norse",
-            "stars": 828,
+            "stars": 827,
             "topics": [
               "autograd",
               "deep-learning",
@@ -1956,7 +1956,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:52:40.926Z",
+    "last_updated": "2026-11-29T10:58:10.537Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥🔥🔥A collection of some awesome public SNN(Spiking Neural Network) projects.",
